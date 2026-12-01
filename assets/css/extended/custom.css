@@ -300,37 +300,37 @@ pre {
 }
 
 .md-content .highlight:not(table) {
-    border: none;
-    border-radius: 12px;
+    border: none !important;
+    border-radius: 12px !important;
     overflow: hidden;
     position: relative;
-    background: #1e1e1e;
+    background: #1e1e1e !important;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
-/* macOS 红绿灯按钮：三个小圆点 */
+/* macOS 红绿灯按钮：三个小圆点，在代码内容上方留白区 */
 .md-content .highlight:not(table)::before {
     content: "";
     position: absolute;
-    top: 10px;
-    left: 14px;
+    top: 12px;
+    left: 16px;
     width: 42px;
     height: 12px;
     background:
         radial-gradient(circle at 6px 6px, #ff5f57 5px, transparent 5.5px),
         radial-gradient(circle at 21px 6px, #febc2e 5px, transparent 5.5px),
         radial-gradient(circle at 36px 6px, #28c840 5px, transparent 5.5px);
-    z-index: 1;
+    z-index: 2;
 }
 
 .md-content pre code {
-    color: #d4d4d4;
+    color: #d4d4d4 !important;
     font-size: 14px;
     line-height: 1.7;
-    padding: 36px 16px 16px;
+    padding: 40px 16px 16px !important;
     word-break: normal;
-    border-radius: 0;
-    background: #1e1e1e;
+    border-radius: 0 !important;
+    background: #1e1e1e !important;
 }
 
 /* 终端窗口语法高亮：VS Code Dark+ 色板 */
