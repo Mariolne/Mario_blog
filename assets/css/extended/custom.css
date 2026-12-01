@@ -295,22 +295,51 @@ body.has-side-toc .post-single > details.toc {
     box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45);
 }
 
-/* ===== 8. 代码块：磨砂卡片风格 ===== */
+/* ===== 8. 代码块：macOS 终端窗口风格 ===== */
+code,
+pre {
+    font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+}
+
 .md-content .highlight:not(table) {
     border: 1px solid rgba(0, 0, 0, 0.06);
     border-radius: 12px;
     overflow: hidden;
+    position: relative;
 }
 
 [data-theme="dark"] .md-content .highlight:not(table) {
     border-color: rgba(255, 255, 255, 0.08);
 }
 
+/* macOS 红绿灯按钮：三个小圆点 */
+.md-content .highlight:not(table)::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    width: 42px;
+    height: 12px;
+    background:
+        radial-gradient(circle at 6px 6px, #ff5f57 5px, transparent 5.5px),
+        radial-gradient(circle at 21px 6px, #febc2e 5px, transparent 5.5px),
+        radial-gradient(circle at 36px 6px, #28c840 5px, transparent 5.5px);
+    z-index: 1;
+}
+
+[data-theme="dark"] .md-content .highlight:not(table)::before {
+    /* 暗色下稍微调亮 */
+    background:
+        radial-gradient(circle at 6px 6px, #ff5f57 5px, transparent 5.5px),
+        radial-gradient(circle at 21px 6px, #febc2e 5px, transparent 5.5px),
+        radial-gradient(circle at 36px 6px, #28c840 5px, transparent 5.5px);
+}
+
 .md-content pre code {
     color: #24292f;
     font-size: 14px;
     line-height: 1.7;
-    padding: 16px;
+    padding: 36px 16px 16px;
     word-break: normal;
     border-radius: 0;
     background: var(--code-block-bg);
