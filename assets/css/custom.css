@@ -208,10 +208,10 @@ body {
     text-underline-offset: 3px;
 }
 
-/* —— 代码块：macOS 终端窗口（无语法高亮，统一浅灰文字） —— */
+/* —— 代码块：macOS 终端窗口 + 语法高亮 —— */
 .prose pre,
 .prose .highlight {
-    background: #212121 !important;
+    background: #1e1e1e !important;
     color: #d4d4d4 !important;
     border: none !important;
     border-radius: 14px !important;
@@ -230,12 +230,11 @@ body {
 .prose pre code,
 .prose .highlight code,
 .prose .chroma {
-    color: #d4d4d4 !important;
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace !important;
-    font-size: 14px;
-    line-height: 1.7;
-    padding: 40px 16px 16px !important;
-    background: #212121 !important;
+    font-size: 15px;
+    line-height: 1.8;
+    padding: 40px 20px 20px !important;
+    background: #1e1e1e !important;
     border-radius: 0 !important;
     display: block !important;
     white-space: pre !important;
@@ -251,14 +250,17 @@ body {
     position: static !important;
 }
 
-/* 统一所有 chroma token 颜色——不做语法高亮 */
+/* VS Code Dark+ 语法高亮配色 */
 .prose .chroma .k,
 .prose .chroma .kc,
 .prose .chroma .kd,
 .prose .chroma .kn,
 .prose .chroma .kp,
 .prose .chroma .kr,
-.prose .chroma .kt,
+.prose .chroma .kt {
+    color: #569cd6 !important;
+}
+
 .prose .chroma .s,
 .prose .chroma .sa,
 .prose .chroma .sb,
@@ -272,38 +274,62 @@ body {
 .prose .chroma .si,
 .prose .chroma .sx,
 .prose .chroma .sr,
-.prose .chroma .ss,
+.prose .chroma .ss {
+    color: #ce9178 !important;
+}
+
 .prose .chroma .c,
 .prose .chroma .ch,
 .prose .chroma .cm,
 .prose .chroma .c1,
 .prose .chroma .cs,
 .prose .chroma .cp,
-.prose .chroma .cpf,
+.prose .chroma .cpf {
+    color: #6a9955 !important;
+}
+
 .prose .chroma .nf,
-.prose .chroma .fm,
+.prose .chroma .fm {
+    color: #dcdcaa !important;
+}
+
 .prose .chroma .nc,
 .prose .chroma .nn,
 .prose .chroma .nb,
-.prose .chroma .bp,
-.prose .chroma .nt,
+.prose .chroma .bp {
+    color: #4ec9b0 !important;
+}
+
+.prose .chroma .nt {
+    color: #c586c0 !important;
+}
+
 .prose .chroma .na,
 .prose .chroma .nv,
 .prose .chroma .vg,
 .prose .chroma .vi,
 .prose .chroma .vm,
-.prose .chroma .nx,
+.prose .chroma .nx {
+    color: #9cdcfe !important;
+}
+
 .prose .chroma .m,
 .prose .chroma .mb,
 .prose .chroma .mf,
 .prose .chroma .mh,
 .prose .chroma .mi,
 .prose .chroma .il,
-.prose .chroma .mo,
+.prose .chroma .mo {
+    color: #b5cea8 !important;
+}
+
 .prose .chroma .o,
-.prose .chroma .ow,
-.prose .chroma .err {
+.prose .chroma .ow {
     color: #d4d4d4 !important;
+}
+
+.prose .chroma .err {
+    color: #f44747 !important;
 }
 
 .prose .highlight:not(table)::before {
@@ -396,4 +422,78 @@ button:focus-visible {
     .post-index__title {
         font-size: 17px !important;
     }
+}
+
+/* —— 左侧定位导航 —— */
+.side-toc {
+    display: none;
+    position: fixed;
+    top: 80px;
+    bottom: 24px;
+    width: 180px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    font-size: 13px;
+    scrollbar-width: thin;
+}
+
+.side-toc-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #86868b;
+    padding: 0 12px;
+    margin-bottom: 8px;
+}
+
+.side-toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.side-toc li {
+    margin: 2px 0;
+}
+
+.side-toc a {
+    display: block;
+    padding: 5px 12px;
+    color: #86868b;
+    text-decoration: none !important;
+    border-left: 2px solid transparent;
+    border-radius: 0 6px 6px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: color 0.2s, background 0.2s, border-color 0.2s;
+}
+
+.side-toc a:hover {
+    color: #1d1d1f;
+    background: rgba(0, 0, 0, 0.04);
+}
+
+[data-appearance="dark"] .side-toc a:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f5f5f7;
+}
+
+.side-toc a.active {
+    color: #0071e3;
+    border-left-color: #0071e3;
+    background: rgba(0, 113, 227, 0.06);
+    font-weight: 600;
+}
+
+/* 文章页加宽容器 */
+.prose {
+    max-width: 100% !important;
+}
+
+/* 代码块加宽 */
+.prose .highlight,
+.prose pre {
+    max-width: 100% !important;
 }
