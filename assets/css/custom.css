@@ -215,16 +215,21 @@ body {
     color: #d4d4d4 !important;
     border: none !important;
     border-radius: 14px !important;
-    overflow: hidden;
+    overflow: visible !important;
     position: relative;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+    display: block !important;
+}
+
+.prose pre {
+    overflow-x: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
 
 .prose pre code,
 .prose .highlight code,
-.prose .chroma,
-.prose .chroma .line,
-.prose .chroma .cl {
+.prose .chroma {
     color: #d4d4d4 !important;
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace !important;
     font-size: 14px;
@@ -232,6 +237,18 @@ body {
     padding: 40px 16px 16px !important;
     background: #212121 !important;
     border-radius: 0 !important;
+    display: block !important;
+    white-space: pre !important;
+    overflow: visible !important;
+}
+
+/* chroma 行/ span 强制 inline，防止 flex 错位 */
+.prose .chroma .line,
+.prose .chroma .cl,
+.prose .chroma span {
+    display: inline !important;
+    float: none !important;
+    position: static !important;
 }
 
 /* 统一所有 chroma token 颜色——不做语法高亮 */
@@ -285,9 +302,7 @@ body {
 .prose .chroma .mo,
 .prose .chroma .o,
 .prose .chroma .ow,
-.prose .chroma .err,
-.prose .chroma .line,
-.prose .chroma .cl {
+.prose .chroma .err {
     color: #d4d4d4 !important;
 }
 
