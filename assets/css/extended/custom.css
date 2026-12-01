@@ -31,6 +31,16 @@ html[data-theme="dark"] body {
     margin-bottom: 40px;
 }
 
+/* 首页 Hero 区：主卡片全宽无圆角 */
+.main:has(.hero) {
+    max-width: 100% !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
 [data-theme="dark"] .main {
     background-color: rgba(28, 28, 30, 0.78) !important;
     border-color: rgba(255, 255, 255, 0.08);
@@ -389,14 +399,14 @@ input:focus-visible {
 /* —— Hero Section —— */
 .hero {
     position: relative;
-    min-height: 90vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
     overflow: hidden;
-    padding: 120px 20px 80px;
+    padding: 140px 20px 100px;
 }
 
 .hero-bg {
@@ -411,7 +421,8 @@ input:focus-visible {
 .hero-content {
     position: relative;
     z-index: 1;
-    max-width: 680px;
+    max-width: 900px;
+    width: 100%;
 }
 
 .hero-badge {
@@ -436,11 +447,11 @@ input:focus-visible {
 }
 
 .hero-title {
-    font-size: clamp(48px, 8vw, 88px);
+    font-size: clamp(56px, 10vw, 120px);
     font-weight: 700;
     letter-spacing: -0.04em;
     line-height: 1.05;
-    margin: 0 0 16px;
+    margin: 0 0 20px;
     background: linear-gradient(135deg, #1d1d1f 0%, #48484a 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -463,9 +474,9 @@ input:focus-visible {
 }
 
 .hero-subtitle {
-    font-size: 20px;
+    font-size: 24px;
     color: var(--secondary);
-    margin: 0 0 40px;
+    margin: 0 0 48px;
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.7s ease 0.5s, transform 0.7s ease 0.5s;
@@ -494,9 +505,9 @@ input:focus-visible {
 .hero-btn {
     display: inline-flex;
     align-items: center;
-    padding: 12px 28px;
+    padding: 16px 36px;
     border-radius: 980px;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 500;
     text-decoration: none;
     transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
@@ -561,7 +572,7 @@ input:focus-visible {
 .posts-section {
     max-width: 900px;
     margin: 0 auto;
-    padding: 80px 20px;
+    padding: 100px 20px 60px;
 }
 
 .section-header {
