@@ -32,7 +32,7 @@ summaryLength = 80
 
     [params.home]
         headline = "Mario"
-        description = "Algorithms · Notes"
+        description = "AI Infra · CUDA · Algorithms · Systems"
         highlight = "Mario"
 
         [[params.home.actions]]
@@ -44,6 +44,9 @@ summaryLength = 80
             label = "About"
             url = "/Mario_blog/about/"
             variant = "secondary"
+
+    [params.home.tags]
+        tags = ["AI Infra", "CUDA", "C++", "Python", "Algorithms", "Systems", "Distributed", "LLM", "Competitive Programming", "LeetCode"]
 
 [[menu.main]]
     identifier = "posts"

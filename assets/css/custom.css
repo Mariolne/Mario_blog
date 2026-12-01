@@ -1,8 +1,8 @@
 /* SystemOne × Apple 风格适配 */
 
-/* —— 背景：苹果标准 #f5f5f7 —— */
+/* —— 背景：奶油米白（SystemOne Demo 风格）—— */
 html {
-    background: #f5f5f7 !important;
+    background: #f4f1ea !important;
 }
 
 body {
@@ -44,8 +44,37 @@ body {
 .hero__deck {
     font-size: 22px !important;
     color: #6e6e73;
-    margin: 0 auto 40px !important;
+    margin: 0 auto 32px !important;
     max-width: 600px;
+}
+
+/* —— 技能标签 —— */
+.hero__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 0 auto 40px !important;
+    max-width: 680px;
+}
+
+.tag-pill {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #1d1d1f;
+    background: rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 5px 14px;
+    border-radius: 980px;
+    transition: all 0.2s ease;
+}
+
+.tag-pill:hover {
+    background: rgba(0, 113, 227, 0.08);
+    border-color: rgba(0, 113, 227, 0.2);
+    color: #0071e3;
 }
 
 .hero__eyebrow,

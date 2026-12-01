@@ -6,8 +6,12 @@ ShowToc: false
 ShowBreadCrumbs: false
 ---
 
-计算机专业在读，主要折腾算法竞赛，也用 C++ / Java / Python 写点小工具。
+CS undergrad passionate about AI Infrastructure, CUDA kernels, and systems programming.
 
-题解和笔记都在 [Posts](/Mario_blog/posts/)。
+Currently exploring: AI Infra · CUDA · C++ · Python · Distributed Systems · LLM Inference
+
+Solutions and notes on the [Posts](/Mario_blog/posts/) page.
 
 - GitHub: [Mariolne](https://github.com/Mariolne)
+
+> AI生成
