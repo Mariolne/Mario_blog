@@ -1,7 +1,7 @@
 baseURL = "https://mariolne.github.io/"
 defaultContentLanguage = "en"
 title = "Mario"
-theme = "PaperMod"
+theme = "systemone"
 enableRobotsTXT = true
 hasCJKLanguage = true
 summaryLength = 80
@@ -9,7 +9,6 @@ summaryLength = 80
 [pagination]
     pagerSize = 10
 
-# 代码高亮：输出 class 而非内联样式，配色由 assets/css/includes/chroma-styles.css 控制
 [markup]
     [markup.highlight]
         noClasses = false
@@ -26,40 +25,25 @@ summaryLength = 80
     env = "production"
     author = "Mario"
     description = "Algorithms · Notes"
-    defaultTheme = "auto"
-    ShowReadingTime = true
-    ShowShareButtons = false
-    ShowPostNavLinks = true
-    ShowBreadCrumbs = true
-    ShowCodeCopyButtons = true
-    ShowToc = true
-    TocOpen = false
-    ShowFullTextinRSS = true
-    displayFullLangName = false
-    DateFormat = "2006-01-02"
 
-    [params.profileMode]
-        enabled = true
-        title = "Mario"
-        subtitle = "Algorithms · Notes"
-        imageWidth = 120
-        imageHeight = 120
+    [params.design]
+        appearance = "auto"
+        containerMax = "900px"
 
-        [[params.profileMode.buttons]]
-            name = "Posts"
-            url = "posts/"
+    [params.home]
+        headline = "Mario"
+        description = "Algorithms · Notes"
+        highlight = "Mario"
 
-        [[params.profileMode.buttons]]
-            name = "Tags"
-            url = "tags/"
+        [[params.home.actions]]
+            label = "Posts"
+            url = "/Mario_blog/posts/"
+            variant = "primary"
 
-        [[params.profileMode.buttons]]
-            name = "About"
-            url = "about/"
-
-    [[params.socialIcons]]
-            name = "github"
-            url = "https://github.com/Mariolne"
+        [[params.home.actions]]
+            label = "About"
+            url = "/Mario_blog/about/"
+            variant = "secondary"
 
 [[menu.main]]
     identifier = "posts"
@@ -78,12 +62,6 @@ summaryLength = 80
     name = "Archives"
     url = "/archives/"
     weight = 30
-
-[[menu.main]]
-    identifier = "search"
-    name = "Search"
-    url = "/search/"
-    weight = 40
 
 [[menu.main]]
     identifier = "about"
