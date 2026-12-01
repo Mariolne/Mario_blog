@@ -293,144 +293,57 @@ body.has-side-toc .post-single > details.toc {
     box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45);
 }
 
-/* ===== 8. 代码块：macOS 终端窗口风格（始终深色） ===== */
+/* ===== 8. 代码块：macOS 窗口风格（白底 + 大红绿灯） ===== */
 code,
 pre {
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
 }
 
 .md-content .highlight:not(table) {
-    border: none !important;
-    border-radius: 12px !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    border-radius: 14px !important;
     overflow: hidden;
     position: relative;
-    background: #1e1e1e !important;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    background: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-/* macOS 红绿灯按钮：三个小圆点，在代码内容上方留白区 */
+/* macOS 红绿灯按钮：三个圆点，放大但留足上方空间不挡代码 */
 .md-content .highlight:not(table)::before {
     content: "";
     position: absolute;
-    top: 12px;
-    left: 16px;
-    width: 42px;
-    height: 12px;
+    top: 14px;
+    left: 18px;
+    width: 54px;
+    height: 16px;
     background:
-        radial-gradient(circle at 6px 6px, #ff5f57 5px, transparent 5.5px),
-        radial-gradient(circle at 21px 6px, #febc2e 5px, transparent 5.5px),
-        radial-gradient(circle at 36px 6px, #28c840 5px, transparent 5.5px);
+        radial-gradient(circle at 8px 8px, #ff5f57 7px, transparent 7.5px),
+        radial-gradient(circle at 27px 8px, #febc2e 7px, transparent 7.5px),
+        radial-gradient(circle at 46px 8px, #28c840 7px, transparent 7.5px);
     z-index: 2;
 }
 
 .md-content pre code {
-    color: #d4d4d4 !important;
+    color: #1d1d1f !important;
     font-size: 14px;
     line-height: 1.7;
-    padding: 40px 16px 16px !important;
+    padding: 48px 18px 18px !important;
     word-break: normal;
     border-radius: 0 !important;
-    background: #1e1e1e !important;
+    background: #ffffff !important;
 }
 
-/* 终端窗口语法高亮：VS Code Dark+ 色板 */
-.md-content .chroma .k,
-.md-content .chroma .kc,
-.md-content .chroma .kd,
-.md-content .chroma .kn,
-.md-content .chroma .kp,
-.md-content .chroma .kr,
-.md-content .chroma .kt {
-    color: #569cd6;
-}
-
-.md-content .chroma .s,
-.md-content .chroma .sa,
-.md-content .chroma .sb,
-.md-content .chroma .sc,
-.md-content .chroma .dl,
-.md-content .chroma .sd,
-.md-content .chroma .s1,
-.md-content .chroma .s2,
-.md-content .chroma .se,
-.md-content .chroma .sh,
-.md-content .chroma .si,
-.md-content .chroma .sx,
-.md-content .chroma .sr,
-.md-content .chroma .ss {
-    color: #ce9178;
-}
-
-.md-content .chroma .c,
-.md-content .chroma .ch,
-.md-content .chroma .cm,
-.md-content .chroma .c1,
-.md-content .chroma .cs,
-.md-content .chroma .cp,
-.md-content .chroma .cpf {
-    color: #6a9955;
-}
-
-.md-content .chroma .nf,
-.md-content .chroma .fm {
-    color: #dcdcaa;
-}
-
-.md-content .chroma .nc,
-.md-content .chroma .nn,
-.md-content .chroma .nb,
-.md-content .chroma .bp {
-    color: #4ec9b0;
-}
-
-.md-content .chroma .nt {
-    color: #c586c0;
-}
-
-.md-content .chroma .na,
-.md-content .chroma .nv,
-.md-content .chroma .vg,
-.md-content .chroma .vi,
-.md-content .chroma .vm,
-.md-content .chroma .nx {
-    color: #9cdcfe;
-}
-
-.md-content .chroma .m,
-.md-content .chroma .mb,
-.md-content .chroma .mf,
-.md-content .chroma .mh,
-.md-content .chroma .mi,
-.md-content .chroma .il,
-.md-content .chroma .mo {
-    color: #b5cea8;
-}
-
-.md-content .chroma .o,
-.md-content .chroma .ow {
-    color: #d4d4d4;
-}
-
-.md-content .chroma .err {
-    color: #f44747;
-}
-
-.md-content .chroma .line,
-.md-content .chroma .cl {
-    color: #d4d4d4;
-}
-
-/* 复制按钮：深色底上的浅色 */
+/* 复制按钮 */
 .copy-code {
-    color: #808080;
-    background: rgba(255, 255, 255, 0.08);
+    color: #86868b;
+    background: rgba(0, 0, 0, 0.06);
     border-radius: 6px;
     transition: background 0.2s ease;
 }
 
 .copy-code:hover {
-    background: rgba(255, 255, 255, 0.15);
-    color: #c8c8c8;
+    background: rgba(0, 0, 0, 0.1);
+    color: #6e6e73;
 }
 
 /* ===== 9. 细节：选区色 / 细滚动条 / 聚焦光环 ===== */
