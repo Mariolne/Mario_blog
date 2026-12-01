@@ -1,34 +1,32 @@
-/* 站点自定义样式 · Apple 风格精修版：近白底、苹果蓝、磨砂卡片、大圆角、丝滑过渡 */
+/* 站点自定义样式 · Apple 纯净版：纯白底、终端式代码块、极简留白 */
 
-/* —— 背景：极淡渐变，干净不抢戏 —— */
+/* —— 背景：苹果标准 #f5f5f7 —— */
 html {
-    background: linear-gradient(165deg, #f7f8fa 0%, #f2f4f7 55%, #eef1f6 100%) fixed !important;
+    background: #f5f5f7 !important;
 }
 
 body {
     background: transparent !important;
     min-height: 100vh;
-    color: #1d1d1f; /* Apple 经典正文色 */
+    color: #1d1d1f;
 }
 
-/* 深色模式背景：纯黑系 */
+/* 深色模式背景 */
 html[data-theme="dark"] {
-    background: linear-gradient(165deg, #000000 0%, #101012 55%, #161618 100%) fixed !important;
+    background: #000000 !important;
 }
 
 html[data-theme="dark"] body {
     color: #f5f5f7;
 }
 
-/* —— 主卡片：磨砂玻璃 + 大圆角 + 苹果式柔阴影 —— */
+/* —— 主卡片：纯白 + 极淡阴影 —— */
 .main {
-    background-color: rgba(255, 255, 255, 0.72) !important;
-    backdrop-filter: blur(20px) saturate(160%);
-    -webkit-backdrop-filter: blur(20px) saturate(160%);
-    padding: 28px 38px;
-    border-radius: 18px;
-    border: 1px solid rgba(255, 255, 255, 0.65);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02), 0 12px 40px rgba(0, 0, 0, 0.05);
+    background-color: #ffffff !important;
+    padding: 32px 40px;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.04);
     margin-top: 32px;
     margin-bottom: 40px;
 }
@@ -295,21 +293,19 @@ body.has-side-toc .post-single > details.toc {
     box-shadow: 0 16px 44px rgba(0, 0, 0, 0.45);
 }
 
-/* ===== 8. 代码块：macOS 终端窗口风格 ===== */
+/* ===== 8. 代码块：macOS 终端窗口风格（始终深色） ===== */
 code,
 pre {
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
 }
 
 .md-content .highlight:not(table) {
-    border: 1px solid rgba(0, 0, 0, 0.06);
+    border: none;
     border-radius: 12px;
     overflow: hidden;
     position: relative;
-}
-
-[data-theme="dark"] .md-content .highlight:not(table) {
-    border-color: rgba(255, 255, 255, 0.08);
+    background: #1e1e1e;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
 /* macOS 红绿灯按钮：三个小圆点 */
@@ -317,7 +313,7 @@ pre {
     content: "";
     position: absolute;
     top: 10px;
-    left: 12px;
+    left: 14px;
     width: 42px;
     height: 12px;
     background:
@@ -327,124 +323,114 @@ pre {
     z-index: 1;
 }
 
-[data-theme="dark"] .md-content .highlight:not(table)::before {
-    /* 暗色下稍微调亮 */
-    background:
-        radial-gradient(circle at 6px 6px, #ff5f57 5px, transparent 5.5px),
-        radial-gradient(circle at 21px 6px, #febc2e 5px, transparent 5.5px),
-        radial-gradient(circle at 36px 6px, #28c840 5px, transparent 5.5px);
-}
-
 .md-content pre code {
-    color: #24292f;
+    color: #d4d4d4;
     font-size: 14px;
     line-height: 1.7;
     padding: 36px 16px 16px;
     word-break: normal;
     border-radius: 0;
-    background: var(--code-block-bg);
+    background: #1e1e1e;
 }
 
-:root[data-theme="dark"] .md-content pre code {
-    color: #e8e8ed;
+/* 终端窗口语法高亮：VS Code Dark+ 色板 */
+.md-content .chroma .k,
+.md-content .chroma .kc,
+.md-content .chroma .kd,
+.md-content .chroma .kn,
+.md-content .chroma .kp,
+.md-content .chroma .kr,
+.md-content .chroma .kt {
+    color: #569cd6;
 }
 
+.md-content .chroma .s,
+.md-content .chroma .sa,
+.md-content .chroma .sb,
+.md-content .chroma .sc,
+.md-content .chroma .dl,
+.md-content .chroma .sd,
+.md-content .chroma .s1,
+.md-content .chroma .s2,
+.md-content .chroma .se,
+.md-content .chroma .sh,
+.md-content .chroma .si,
+.md-content .chroma .sx,
+.md-content .chroma .sr,
+.md-content .chroma .ss {
+    color: #ce9178;
+}
+
+.md-content .chroma .c,
+.md-content .chroma .ch,
+.md-content .chroma .cm,
+.md-content .chroma .c1,
+.md-content .chroma .cs,
+.md-content .chroma .cp,
+.md-content .chroma .cpf {
+    color: #6a9955;
+}
+
+.md-content .chroma .nf,
+.md-content .chroma .fm {
+    color: #dcdcaa;
+}
+
+.md-content .chroma .nc,
+.md-content .chroma .nn,
+.md-content .chroma .nb,
+.md-content .chroma .bp {
+    color: #4ec9b0;
+}
+
+.md-content .chroma .nt {
+    color: #c586c0;
+}
+
+.md-content .chroma .na,
+.md-content .chroma .nv,
+.md-content .chroma .vg,
+.md-content .chroma .vi,
+.md-content .chroma .vm,
+.md-content .chroma .nx {
+    color: #9cdcfe;
+}
+
+.md-content .chroma .m,
+.md-content .chroma .mb,
+.md-content .chroma .mf,
+.md-content .chroma .mh,
+.md-content .chroma .mi,
+.md-content .chroma .il,
+.md-content .chroma .mo {
+    color: #b5cea8;
+}
+
+.md-content .chroma .o,
+.md-content .chroma .ow {
+    color: #d4d4d4;
+}
+
+.md-content .chroma .err {
+    color: #f44747;
+}
+
+.md-content .chroma .line,
+.md-content .chroma .cl {
+    color: #d4d4d4;
+}
+
+/* 复制按钮：深色底上的浅色 */
 .copy-code {
-    color: var(--secondary);
-    background: rgba(0, 0, 0, 0.06);
-    border-radius: 8px;
+    color: #808080;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
     transition: background 0.2s ease;
 }
 
 .copy-code:hover {
-    background: rgba(0, 0, 0, 0.1);
-}
-
-:root[data-theme="dark"] .copy-code {
-    color: rgba(255, 255, 255, 0.8);
-    background: rgba(255, 255, 255, 0.1);
-}
-
-/* 暗色模式下的语法高亮（GitHub Dark 色板） */
-:root[data-theme="dark"] .chroma .k,
-:root[data-theme="dark"] .chroma .kc,
-:root[data-theme="dark"] .chroma .kd,
-:root[data-theme="dark"] .chroma .kn,
-:root[data-theme="dark"] .chroma .kp,
-:root[data-theme="dark"] .chroma .kr,
-:root[data-theme="dark"] .chroma .kt {
-    color: #ff7b72;
-}
-
-:root[data-theme="dark"] .chroma .s,
-:root[data-theme="dark"] .chroma .sa,
-:root[data-theme="dark"] .chroma .sb,
-:root[data-theme="dark"] .chroma .sc,
-:root[data-theme="dark"] .chroma .dl,
-:root[data-theme="dark"] .chroma .sd,
-:root[data-theme="dark"] .chroma .s1,
-:root[data-theme="dark"] .chroma .s2,
-:root[data-theme="dark"] .chroma .se,
-:root[data-theme="dark"] .chroma .sh,
-:root[data-theme="dark"] .chroma .si,
-:root[data-theme="dark"] .chroma .sx,
-:root[data-theme="dark"] .chroma .sr,
-:root[data-theme="dark"] .chroma .ss {
-    color: #a5d6ff;
-}
-
-:root[data-theme="dark"] .chroma .c,
-:root[data-theme="dark"] .chroma .ch,
-:root[data-theme="dark"] .chroma .cm,
-:root[data-theme="dark"] .chroma .c1,
-:root[data-theme="dark"] .chroma .cs,
-:root[data-theme="dark"] .chroma .cp,
-:root[data-theme="dark"] .chroma .cpf {
-    color: #8b949e;
-}
-
-:root[data-theme="dark"] .chroma .m,
-:root[data-theme="dark"] .chroma .mb,
-:root[data-theme="dark"] .chroma .mf,
-:root[data-theme="dark"] .chroma .mh,
-:root[data-theme="dark"] .chroma .mi,
-:root[data-theme="dark"] .chroma .il,
-:root[data-theme="dark"] .chroma .mo {
-    color: #79c0ff;
-}
-
-:root[data-theme="dark"] .chroma .nf,
-:root[data-theme="dark"] .chroma .fm {
-    color: #d2a8ff;
-}
-
-:root[data-theme="dark"] .chroma .nc,
-:root[data-theme="dark"] .chroma .nn,
-:root[data-theme="dark"] .chroma .nb,
-:root[data-theme="dark"] .chroma .bp {
-    color: #ffa657;
-}
-
-:root[data-theme="dark"] .chroma .nt {
-    color: #7ee787;
-}
-
-:root[data-theme="dark"] .chroma .na,
-:root[data-theme="dark"] .chroma .nv,
-:root[data-theme="dark"] .chroma .vg,
-:root[data-theme="dark"] .chroma .vi,
-:root[data-theme="dark"] .chroma .vm,
-:root[data-theme="dark"] .chroma .nx {
-    color: #adbac7;
-}
-
-:root[data-theme="dark"] .chroma .o,
-:root[data-theme="dark"] .chroma .ow {
-    color: #f0f6fc;
-}
-
-:root[data-theme="dark"] .chroma .err {
-    color: #ffa198;
+    background: rgba(255, 255, 255, 0.15);
+    color: #c8c8c8;
 }
 
 /* ===== 9. 细节：选区色 / 细滚动条 / 聚焦光环 ===== */
