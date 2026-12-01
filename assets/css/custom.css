@@ -208,14 +208,15 @@ body {
     text-underline-offset: 3px;
 }
 
-/* —— 代码块：macOS 终端窗口 + 红绿灯 —— */
+/* —— 代码块：macOS 终端窗口（无语法高亮，统一浅灰文字） —— */
 .prose pre,
 .prose .highlight {
-    background: #1e1e1e !important;
-    border-radius: 12px !important;
+    background: #212121 !important;
+    border: none !important;
+    border-radius: 14px !important;
     overflow: hidden;
     position: relative;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
 }
 
 .prose pre code,
@@ -225,8 +226,65 @@ body {
     font-size: 14px;
     line-height: 1.7;
     padding: 40px 16px 16px !important;
-    background: #1e1e1e !important;
+    background: #212121 !important;
     border-radius: 0 !important;
+}
+
+/* 统一所有 chroma token 颜色——不做语法高亮 */
+.prose .chroma .k,
+.prose .chroma .kc,
+.prose .chroma .kd,
+.prose .chroma .kn,
+.prose .chroma .kp,
+.prose .chroma .kr,
+.prose .chroma .kt,
+.prose .chroma .s,
+.prose .chroma .sa,
+.prose .chroma .sb,
+.prose .chroma .sc,
+.prose .chroma .dl,
+.prose .chroma .sd,
+.prose .chroma .s1,
+.prose .chroma .s2,
+.prose .chroma .se,
+.prose .chroma .sh,
+.prose .chroma .si,
+.prose .chroma .sx,
+.prose .chroma .sr,
+.prose .chroma .ss,
+.prose .chroma .c,
+.prose .chroma .ch,
+.prose .chroma .cm,
+.prose .chroma .c1,
+.prose .chroma .cs,
+.prose .chroma .cp,
+.prose .chroma .cpf,
+.prose .chroma .nf,
+.prose .chroma .fm,
+.prose .chroma .nc,
+.prose .chroma .nn,
+.prose .chroma .nb,
+.prose .chroma .bp,
+.prose .chroma .nt,
+.prose .chroma .na,
+.prose .chroma .nv,
+.prose .chroma .vg,
+.prose .chroma .vi,
+.prose .chroma .vm,
+.prose .chroma .nx,
+.prose .chroma .m,
+.prose .chroma .mb,
+.prose .chroma .mf,
+.prose .chroma .mh,
+.prose .chroma .mi,
+.prose .chroma .il,
+.prose .chroma .mo,
+.prose .chroma .o,
+.prose .chroma .ow,
+.prose .chroma .err,
+.prose .chroma .line,
+.prose .chroma .cl {
+    color: #d4d4d4 !important;
 }
 
 .prose .highlight:not(table)::before {
