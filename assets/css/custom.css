@@ -32,11 +32,12 @@ body {
     font-weight: 700;
     letter-spacing: -0.04em;
     line-height: 1.05;
+    text-align: center !important;
     background: linear-gradient(135deg, #1d1d1f 0%, #48484a 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    margin: 16px 0 !important;
+    margin: 16px auto !important;
 }
 
 [data-appearance="dark"] .hero__title {
