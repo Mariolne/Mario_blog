@@ -81,8 +81,9 @@ document.querySelectorAll('.post-index__item').forEach(function(card) {
     var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
 
     function place() {
-        var left = main.getBoundingClientRect().left - 200;
-        var on = left >= 8;
+        var ref = prose || main;
+        var left = ref.getBoundingClientRect().left - 180;
+        var on = left >= 0;
         nav.style.display = on ? 'block' : 'none';
         if (on) nav.style.left = left + 'px';
     }
