@@ -11,7 +11,7 @@ body {
 
 /* —— 容器：磨砂卡片 —— */
 .container {
-    max-width: 1350px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -469,7 +469,7 @@ button:focus-visible {
     position: fixed;
     top: 80px;
     bottom: 24px;
-    width: 180px;
+    width: 260px;
     overflow-y: auto;
     overflow-x: hidden;
     font-size: 13px;

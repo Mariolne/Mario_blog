@@ -28,7 +28,7 @@ summaryLength = 80
 
     [params.design]
         appearance = "auto"
-        containerMax = "1350px"
+        containerMax = "900px"
 
     [params.home]
         headline = "Mario"

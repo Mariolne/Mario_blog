@@ -82,7 +82,7 @@ document.querySelectorAll('.post-index__item').forEach(function(card) {
 
     function place() {
         var ref = prose || main;
-        var left = ref.getBoundingClientRect().left - 180;
+        var left = ref.getBoundingClientRect().left - 260;
         var on = left >= 0;
         nav.style.display = on ? 'block' : 'none';
         if (on) nav.style.left = left + 'px';
