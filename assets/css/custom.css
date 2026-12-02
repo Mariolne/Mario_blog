@@ -48,6 +48,16 @@ body {
     max-width: 600px;
 }
 
+/* —— 去掉标题 mark 高亮色（酸柠绿大黄块）—— */
+.hero__title mark,
+.prose mark,
+.prose .mark {
+    background: transparent !important;
+    color: inherit !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+
 /* —— 技能标签 —— */
 .hero__tags {
     display: flex;
