@@ -3,6 +3,7 @@
 {{- if not (in (slice "auto" "light" "dark") $appearance) }}{{ $appearance = "auto" }}{{ end -}}
 <html lang="{{ .Site.Language.Lang | default "en" }}" dir="{{ .Site.Language.Direction | default "ltr" }}"{{ if ne $appearance "auto" }} data-appearance="{{ $appearance }}"{{ end }}>
 <head>
+<link rel="icon" type="image/png" href="/favicon.png">
 {{ partial "head.html" . }}
 </head>
 <body>
