@@ -280,7 +280,7 @@ body {
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace !important;
     font-size: 15px;
     line-height: 1.8;
-    padding: 56px 20px 20px !important;
+    padding: 34px 20px 20px !important;
     background: transparent !important;
     border-radius: 0 !important;
     display: block !important;
@@ -383,7 +383,7 @@ body {
 .prose .highlight:not(table)::before {
     content: "";
     position: absolute;
-    top: 14px;
+    top: 8px;
     left: 18px;
     width: 54px;
     height: 16px;
@@ -665,9 +665,10 @@ button:focus-visible {
     background: rgba(255, 255, 255, 0.08);
 }
 
-/* 文章页加宽容器 */
+/* 文章页内容往右移5px */
 .prose {
     max-width: 100% !important;
+    margin-left: 5px !important;
 }
 
 /* 代码块加宽 */
