@@ -13,5 +13,3 @@ Currently exploring: AI Infra · CUDA · C++ · Python · Distributed Systems ·
 Solutions and notes on the [Posts](/Mario_blog/posts/) page.
 
 - GitHub: [Mariolne](https://github.com/Mariolne)
-
-> AI生成
