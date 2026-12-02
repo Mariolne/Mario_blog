@@ -101,6 +101,18 @@ document.querySelectorAll('.post-index__item').forEach(function(card) {
     spy();
     window.addEventListener('resize', place);
     window.addEventListener('scroll', spy, { passive: true });
+
+    // 点击平滑滑动
+    links.forEach(function(l) {
+        l.addEventListener('click', function(e) {
+            e.preventDefault();
+            var target = document.getElementById(l.getAttribute('href').slice(1));
+            if (target) {
+                var offset = target.getBoundingClientRect().top + window.scrollY - 80;
+                window.scrollTo({ top: offset, behavior: 'smooth' });
+            }
+        });
+    });
 })();
 </script>
 </body>
