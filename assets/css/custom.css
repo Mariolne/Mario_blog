@@ -11,7 +11,7 @@ body {
 
 /* —— 容器：磨砂卡片 —— */
 .container {
-    max-width: 900px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -474,6 +474,13 @@ button:focus-visible {
     overflow-x: hidden;
     font-size: 13px;
     scrollbar-width: thin;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(16px) saturate(150%);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    border-radius: 14px;
+    padding: 16px 0;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
 }
 
 .side-toc-title {
@@ -498,32 +505,42 @@ button:focus-visible {
 
 .side-toc a {
     display: block;
-    padding: 5px 12px;
+    padding: 5px 14px;
     color: #86868b;
     text-decoration: none !important;
-    border-left: 2px solid transparent;
-    border-radius: 0 6px 6px 0;
+    border-left: none;
+    border-radius: 6px;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    transition: color 0.2s, background 0.2s, border-color 0.2s;
+    transition: color 0.2s, background 0.2s;
 }
 
 .side-toc a:hover {
     color: #1d1d1f;
-    background: rgba(0, 0, 0, 0.04);
+    background: rgba(0, 0, 0, 0.03);
 }
 
 [data-appearance="dark"] .side-toc a:hover {
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.05);
     color: #f5f5f7;
 }
 
+[data-appearance="dark"] .side-toc {
+    background: rgba(28, 28, 30, 0.55);
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
 .side-toc a.active {
-    color: #0071e3;
-    border-left-color: #0071e3;
-    background: rgba(0, 113, 227, 0.06);
+    color: #1d1d1f;
+    background: rgba(0, 0, 0, 0.06);
     font-weight: 600;
+}
+
+[data-appearance="dark"] .side-toc a.active {
+    color: #f5f5f7;
+    background: rgba(255, 255, 255, 0.08);
 }
 
 /* 文章页加宽容器 */
