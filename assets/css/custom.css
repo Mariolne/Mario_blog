@@ -11,7 +11,9 @@ body {
 
 /* —— 容器：磨砂卡片 —— */
 .container {
-    max-width: 1100px;
+    max-width: 1100px !important;
+    width: 1100px !important;
+}
     margin: 0 auto;
     padding: 0 24px;
 }
@@ -590,9 +592,9 @@ button:focus-visible {
     overflow-x: hidden;
     font-size: 13px;
     scrollbar-width: thin;
-    background: rgba(255, 255, 255, 0.55);
-    backdrop-filter: blur(16px) saturate(150%);
-    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    background: rgba(255, 255, 255, 0.55) !important;
+    backdrop-filter: blur(16px) saturate(150%) !important;
+    -webkit-backdrop-filter: blur(16px) saturate(150%) !important;
     border-radius: 14px;
     padding: 16px 0;
     border: 1px solid rgba(255, 255, 255, 0.5);
