@@ -280,7 +280,7 @@ body {
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace !important;
     font-size: 15px;
     line-height: 1.8;
-    padding: 48px 20px 20px !important;
+    padding: 20px 20px 20px !important;
     background: transparent !important;
     border-radius: 0 !important;
     display: block !important;
@@ -665,10 +665,11 @@ button:focus-visible {
     background: rgba(255, 255, 255, 0.08);
 }
 
-/* 文章页内容往右移5px */
+/* 文章页内容往右移 */
 .prose {
     max-width: 100% !important;
     margin-left: 5px !important;
+    padding-left: 70px !important;
 }
 
 /* 代码块加宽 */
