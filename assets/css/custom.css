@@ -52,6 +52,7 @@ body {
     color: #6e6e73;
     margin: 0 auto 32px !important;
     max-width: 600px;
+    text-align: center !important;
 }
 
 /* —— 去掉标题 mark 高亮色（酸柠绿大黄块）—— */
